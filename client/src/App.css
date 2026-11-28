@@ -1,0 +1,19 @@
+﻿body { font-family: system-ui, sans-serif; margin: 0; background: #f4f6f8; color: #222; }
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 14px 24px; background: #1e293b; color: #fff; }
+.nav-brand { font-weight: 700; font-size: 1.2rem; }
+.nav-links { display: flex; gap: 16px; align-items: center; }
+.nav-links a { color: #e2e8f0; text-decoration: none; font-weight: 500; }
+.nav-links a:hover { color: #fff; }
+.role-badge { background: #334155; padding: 4px 10px; border-radius: 12px; font-size: 0.85rem; }
+.container { max-width: 860px; margin: 30px auto; padding: 0 16px; }
+.card { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); margin-bottom: 20px; }
+.form-card { max-width: 420px; margin: 40px auto; }
+form { display: flex; flex-direction: column; gap: 12px; }
+input, textarea { padding: 10px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.95rem; }
+button { padding: 10px 16px; border: none; border-radius: 6px; background: #2563eb; color: #fff; cursor: pointer; font-weight: 600; }
+button:hover { background: #1d4ed8; }
+.btn-secondary { background: #64748b; }
+.btn-danger { background: #dc2626; }
+.btn-row { display: flex; gap: 10px; margin-top: 8px; }
+.error { color: #dc2626; font-weight: 500; }
+.success { color: #16a34a; font-weight: 500; }
